@@ -1,0 +1,13 @@
+{
+  "theme": "Cyber Reverb 80s Neon Synthwave",
+  "colors": {
+    "background_dark": "#090818",
+    "background_purple": "#140c2b",
+    "neon_cyan": "#00e5ff",
+    "neon_magenta": "#e040fb",
+    "neon_pink": "#ff2a85",
+    "electric_purple": "#9d4edd",
+    "metallic_border": "#4c3a8a"
+  },
+  "rendering": "100% Vector JUCE Graphics (HiDPI crisp rendering without external image dependencies)"
+}

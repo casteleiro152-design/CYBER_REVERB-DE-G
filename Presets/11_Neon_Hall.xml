@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CyberReverbState>
+  <PARAM id="highPass" value="130.0"/>
+  <PARAM id="lowPass" value="16500.0"/>
+  <PARAM id="gateOn" value="0"/>
+  <PARAM id="gateThresh" value="-24.0"/>
+  <PARAM id="gateHold" value="250.0"/>
+  <PARAM id="gateRelease" value="600.0"/>
+  <PARAM id="preDelay" value="28.0"/>
+  <PARAM id="size" value="90.0"/>
+  <PARAM id="decay" value="5.0"/>
+  <PARAM id="damp" value="28.0"/>
+  <PARAM id="mix" value="38.0"/>
+</CyberReverbState>
